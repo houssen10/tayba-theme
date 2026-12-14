@@ -1331,12 +1331,12 @@ label > span.reqd,
    Guarantees 100% crisp visibility for all links, checkboxes, labels & text
    -------------------------------------------------------------------------- */
 /* LEFT SIDEBAR (Desk & Workspace Navigation) */
-.body-sidebar .standard-sidebar-item:not(.selected):not(.active) .sidebar-item-label,
-.body-sidebar .standard-sidebar-item:not(.selected):not(.active) a,
-.body-sidebar .standard-sidebar-item:not(.selected):not(.active) span:not(.sidebar-notification-count):not(.keyboard-shortcut),
-.desk-sidebar .standard-sidebar-item:not(.selected):not(.active) .sidebar-item-label,
-.desk-sidebar .standard-sidebar-item:not(.selected):not(.active) a,
-.desk-sidebar .standard-sidebar-item:not(.selected):not(.active) span:not(.sidebar-notification-count):not(.keyboard-shortcut) {
+.body-sidebar .standard-sidebar-item:not(.selected):not(.active):not(.active-sidebar) .sidebar-item-label,
+.body-sidebar .standard-sidebar-item:not(.selected):not(.active):not(.active-sidebar) a,
+.body-sidebar .standard-sidebar-item:not(.selected):not(.active):not(.active-sidebar) span:not(.sidebar-notification-count):not(.keyboard-shortcut),
+.desk-sidebar .standard-sidebar-item:not(.selected):not(.active):not(.active-sidebar) .sidebar-item-label,
+.desk-sidebar .standard-sidebar-item:not(.selected):not(.active):not(.active-sidebar) a,
+.desk-sidebar .standard-sidebar-item:not(.selected):not(.active):not(.active-sidebar) span:not(.sidebar-notification-count):not(.keyboard-shortcut) {
     color: #f1f5f9 !important;
     opacity: 1 !important;
     visibility: visible !important;
@@ -1344,9 +1344,22 @@ label > span.reqd,
 
 .body-sidebar .standard-sidebar-item.selected *,
 .body-sidebar .standard-sidebar-item.active *,
+.body-sidebar .standard-sidebar-item.active-sidebar *,
 .desk-sidebar .standard-sidebar-item.selected *,
-.desk-sidebar .standard-sidebar-item.active * {
+.desk-sidebar .standard-sidebar-item.active *,
+.desk-sidebar .standard-sidebar-item.active-sidebar * {
     color: #0f172a !important;
+}
+
+.body-sidebar .standard-sidebar-item.active-sidebar .sidebar-item-icon,
+.body-sidebar .standard-sidebar-item.active-sidebar svg,
+.body-sidebar .standard-sidebar-item.active-sidebar use,
+.body-sidebar .standard-sidebar-item.selected .sidebar-item-icon,
+.body-sidebar .standard-sidebar-item.selected svg,
+.body-sidebar .standard-sidebar-item.selected use,
+.body-sidebar .standard-sidebar-item.active svg {
+    color: #0284c7 !important;
+    stroke: #0284c7 !important;
 }
 
 .body-sidebar .text-ink-gray-7,
