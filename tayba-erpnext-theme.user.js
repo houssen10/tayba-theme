@@ -278,12 +278,12 @@ body, [data-theme="light"], .page-container, .main-section {
     margin-bottom: 4px !important;
 }
 
-.body-sidebar .nested-container .standard-sidebar-item .sidebar-item-label,
-.body-sidebar .nested-container .standard-sidebar-item a,
-.body-sidebar .nested-container .standard-sidebar-item span,
-.desk-sidebar .nested-container .standard-sidebar-item .sidebar-item-label,
-.desk-sidebar .nested-container .standard-sidebar-item a,
-.desk-sidebar .nested-container .standard-sidebar-item span {
+.body-sidebar .nested-container .standard-sidebar-item:not(.active-sidebar):not(.selected):not(.active) .sidebar-item-label,
+.body-sidebar .nested-container .standard-sidebar-item:not(.active-sidebar):not(.selected):not(.active) a,
+.body-sidebar .nested-container .standard-sidebar-item:not(.active-sidebar):not(.selected):not(.active) span,
+.desk-sidebar .nested-container .standard-sidebar-item:not(.active-sidebar):not(.selected):not(.active) .sidebar-item-label,
+.desk-sidebar .nested-container .standard-sidebar-item:not(.active-sidebar):not(.selected):not(.active) a,
+.desk-sidebar .nested-container .standard-sidebar-item:not(.active-sidebar):not(.selected):not(.active) span {
     color: #f1f5f9 !important;
     font-size: 13px !important;
 }
